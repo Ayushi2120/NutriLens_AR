@@ -49,7 +49,7 @@ The project aims to simplify nutritional awareness and encourage healthy eating 
 
 ## 🎥 Demo
 
-Link : https://youtu.be/okw9d6XPv4I
+Link : https://youtu.be/4U2jmR8s0F4?si=I6XJfGdfkT6ajyAi
 
 ## 👩‍💻 Author
 
